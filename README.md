@@ -1,5 +1,7 @@
 # bookbender
 
+<p align="center"><img src="logo.png" alt="bookbender logo" width="520"></p>
+
 A dependency-free Python tool that decrypts Readium LCP-protected publications
 — EPUB, LCPDF and Webpub — using a plaintext passphrase ("reading key").
 
