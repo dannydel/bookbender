@@ -3,8 +3,8 @@
 """
 bookbender - Decrypt Readium LCP-protected publications (EPUB / LCPDF / Webpub).
 
-A pure-Python, dependency-free port of a WebAssembly ebook-decryption tool
-(see reference/). Only the Python standard library is required.
+A pure-Python, dependency-free reimplementation of a WebAssembly ebook
+decryption tool. Only the Python standard library is required.
 
 It supports every Readium LCP encryption profile, including the production
 profiles "2.0" through "2.9" and the legacy "profile-1.0" and "basic-profile".

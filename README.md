@@ -27,8 +27,6 @@ tests/
     test_crypto.py     # AES + BLAKE3 vectors, optional real-license check
     test_epub.py       # end-to-end EPUB decryption round-trip
     test_download.py   # download progress helper
-reference/
-    original-tool.html # the original web tool this was ported from
 ```
 
 ## Testing
