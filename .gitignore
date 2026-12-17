@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Personal samples: publications, licenses and passphrases (never commit)
+samples/
+*.lcpl
+
+# Decrypted publications (copyrighted output)
+*.epub
+*.webpub
+*.lcpdf
+*.pdf
